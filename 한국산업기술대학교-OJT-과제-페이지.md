@@ -60,7 +60,7 @@ GO
 
 트리거의 논리적 테이블 : INSERTED, DELETED
 
-트리거는 새로 추가되는 레코드와 기존 레코드를 논리적인 테이블 INSERTED, DELETED에 각각 갖게 되는데, INSERT TRIGGER의 경우 INSERTED를, DELETE TRIGGE의 경우 DELETED를 각각 트리거 안에서 사용할 수 있다. UPDATE TRIGGER의 경우는 이전 값을 저장하고 있는 DELETED 테이블과 새로운 값을 저장하는 INSERTED 테이블을 함께 사용할 수 있다. 아래 예는, UPDATE TRIGGER의 경우 이전 값과 새로운 값들을 논리적 테이블들을 이용해 보여주는 예제이다.
+트리거는 새로 추가되는 레코드와 기존 레코드를 논리적인 테이블 INSERTED, DELETED에 각각 갖게 되는데, INSERT TRIGGER의 경우 INSERTED를, DELETE TRIGGE의 경우 DELETED를 각각 트리거 안에서 사용할 수 있다. UPDATE TRIGGER의 경우는 이전 값을 저장하고 있는 DELETED 테이블과 새로운 값을 저장하는 INSERTED 테이블을 함께 사용할 수 있음
 
 예제
 -- 예제 테이블 생성
